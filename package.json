@@ -45,14 +45,14 @@
     "framer-motion": "^13.4.6",
     "next": "^16.5.3",
     "pg": "8.20.0",
-    "react": "19.2.6",
+    "react": "19.3.1",
     "react-dom": "19.2.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "4.1.17",
     "@types/node": "22.19.15",
     "@types/pg": "8.18.0",
-    "@types/react": "19.2.14",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.2.3",
     "drizzle-kit": "0.31.10",
     "eslint": "9.39.4",
