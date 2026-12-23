@@ -1,0 +1,15 @@
+# TRACE
+
+> Interactive website intelligence, architectural visualization, and technical audit platform ("The X-ray for the Web") by Teja Priyan, built with Next.js, React 19, TypeScript, Cheerio, and D3 Force graphs.
+
+## Live URLs
+- [TRACE Web Intelligence Platform](https://tracewebsite.vercel.app/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/Trace)
+
+## Core Capabilities
+- **Live Site Architecture Graph:** Crawls pages and renders interactive D3 force-directed link and topology maps.
+- **Technical & Security Audit:** Inspects HTTP security headers, Core Web Vitals signals, SEO metadata, technology stacks, and DOM structure.
+- **Tech Stack:** Next.js 16, React 19, TypeScript, Cheerio, D3 Force, Framer Motion, Tailwind CSS, Drizzle ORM + PostgreSQL.
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
